@@ -14,26 +14,27 @@
   <h1>샷컷(ShotCut) 개인정보처리방침</h1>
   <p>시행일: 2026년 12월 3일</p>
 
-  <h2>1. 수집하는 개인정보 및 100% 온디바이스 처리</h2>
-  <p>샷컷(ShotCut)은 회원가입, 계정 로그인, 광고 SDK, 외부 클라우드 업로드를 요구하지 않습니다. 사용자가 선택한 스크린샷 이미지, 온디바이스 OCR로 추출된 텍스트(영수증·쿠폰·채팅 메모), 만료일 분석 결과는 <strong>100% 사용자 기기 내부에서만 처리 및 저장</strong>되며 단 1바이트도 외부 서버로 전송되지 않습니다.</p>
+  <h2>1. 수집하는 개인정보 및 온디바이스 OCR 처리</h2>
+  <p>샷컷(ShotCut)은 회원가입, 계정 로그인, 광고 SDK, 클라우드 사진 업로드를 요구하지 않습니다. 사용자가 선택한 스크린샷 이미지, 온디바이스 OCR로 추출된 텍스트(영수증·쿠폰·채팅 메모), 만료일 분석 결과는 <strong>사용자 기기 내부에서만 처리 및 저장</strong>되며 외부 서버로 전송되지 않습니다.</p>
 
   <h2>2. 사진 보관함 접근 권한</h2>
   <ul>
-    <li><strong>사진 보관함 읽기/삭제</strong>: 기기 내 스크린샷을 분류(Apple Vision / Google ML Kit 온디바이스 OCR)하고, 사용자가 휴지통 대기열에 담아 명시적으로 최종 승인한 항목만 OS 표준 삭제 팝업을 통해 정리하기 위해서만 사용합니다.</li>
-    <li><strong>미접근 항목</strong>: 위치 정보(GPS)를 수집하지 않으며, 스크린샷 이미지를 개발자 서버나 제3자에게 전송·공유하지 않습니다.</li>
+    <li><strong>사진 보관함 읽기 및 휴지통 이동</strong>: 기기 내 스크린샷을 분류(iOS Apple Vision / Android Google ML Kit 온디바이스 OCR)하고, 사용자가 휴지통 대기열에 담아 명시적으로 최종 승인한 항목만 OS 표준 확인 팝업을 통해 최근 삭제된 항목(iOS) 또는 시스템 휴지통(Android 11+, 30일 이내 복구 가능)으로 이동하기 위해서만 사용합니다.</li>
+    <li><strong>미접근 항목</strong>: 위치 정보(GPS)를 수집하지 않으며, 스크린샷 이미지나 OCR 텍스트를 개발자 서버나 제3자에게 전송·공유하지 않습니다.</li>
   </ul>
 
-  <h2>3. 인앱 결제 및 제3자(RevenueCat) 처리 항목</h2>
+  <h2>3. 제3자 SDK 처리 항목 (RevenueCat · Android ML Kit)</h2>
   <p>선택적 평생 Pro 잠금해제 결제는 Apple App Store 및 Google Play의 공식 결제 시스템과 결제 영수증 검증 서비스인 <strong>RevenueCat, Inc.</strong>을 통해 처리됩니다.</p>
   <ul>
-    <li><strong>처리 항목</strong>: 익명 앱 사용자 식별자(Anonymous App User ID), 인앱 구매 이력 및 영수증 상태, 기기 플랫폼/앱 버전 메타데이터(Pro 권한 확인 및 구매 복원 목적)</li>
-    <li><strong>미수집 항목</strong>: 이름, 이메일, 전화번호, 신용카드/계좌번호, 사진·OCR 데이터, 광고 추적 식별자(IDFA/AAID)는 수집하지 않으며, 제3자 광고·추적 목적으로 데이터를 판매하거나 공유하지 않습니다.</li>
+    <li><strong>RevenueCat 처리 항목</strong>: 익명 앱 사용자 식별자(Anonymous App User ID), 인앱 구매 이력 및 영수증 상태, 기기 플랫폼/앱 버전 메타데이터(Pro 권한 확인 및 구매 복원 목적)</li>
+    <li><strong>Google ML Kit (Android 전용 진단 정보)</strong>: Android 버전의 온디바이스 OCR 모델(Google ML Kit)은 스크린샷 이미지나 인식된 텍스트를 외부로 전송하지 않으나, Google의 ML Kit 공식 정책에 따라 앱 버전·기기 정보·설치 식별자·성능/오류 진단 지표를 Google로 전송할 수 있습니다. (iOS 버전은 Apple 기본 Vision 프레임워크만 사용하며 외부 OCR SDK를 포함하지 않습니다.)</li>
+    <li><strong>미수집 항목</strong>: 이름, 이메일, 전화번호, 신용카드/계좌번호, 사진·OCR 원문, 광고 추적 식별자(IDFA/AAID)는 수집하지 않으며, 제3자 광고·추적 목적으로 데이터를 판매하거나 공유하지 않습니다.</li>
     <li><strong>동등한 보호 수준</strong>: RevenueCat은 본 개인정보처리방침과 동등하거나 그 이상의 개인정보 보호 및 보안 기준을 준수하여 결제 검증 목적에 한해 데이터를 처리합니다.</li>
   </ul>
 
   <h2>4. 데이터 보관 기간, 삭제 및 동의 철회 방법</h2>
   <ul>
-    <li><strong>기기 내 데이터 보관 및 삭제</strong>: OCR 검색 인덱스 캐시와 앱 설정은 사용자 기기에만 보관됩니다. 설정 &gt; OCR 캐시 초기화로 즉시 지우거나 앱을 삭제하면 기기 내 모든 데이터가 즉시 영구 삭제됩니다.</li>
+    <li><strong>기기 내 데이터 보관 및 삭제</strong>: OCR 검색 인덱스 캐시와 앱 설정은 사용자 기기에만 보관됩니다(Android 자동 클라우드 백업 비활성화 적용). 설정 &gt; OCR 캐시 초기화로 즉시 지우거나 앱을 삭제하면 기기 내 모든 데이터가 즉시 영구 삭제됩니다.</li>
     <li><strong>권한 동의 철회</strong>: 사진 보관함 접근 권한은 언제든지 기기의 <em>설정 &gt; 샷컷(ShotCut)</em>에서 변경하거나 철회할 수 있습니다.</li>
     <li><strong>결제 메타데이터 보관 및 삭제 요청</strong>: RevenueCat이 처리하는 익명 앱 사용자 식별자 및 구매 영수증 이력은 평생 Pro 권한 유지·복원 및 관련 법령상 회계 의무를 위해 보관되며, 열람 또는 삭제를 원하시는 경우 아래 이메일로 요청하시면 14일 이내에 처리 결과를 안내해 드립니다.</li>
   </ul>
@@ -46,21 +47,25 @@
   <h1>ShotCut Privacy Policy (English)</h1>
   <p>Effective Date: December 3, 2026</p>
 
-  <h2>1. Information We Collect &amp; 100% On-Device Processing</h2>
-  <p>ShotCut does not require account registration, cloud uploads, or advertising SDKs. All screenshots, extracted OCR text (receipts, expired coupons, chat notes), and search indexes are processed and stored <strong>100% locally on your device</strong> using Apple Vision / Google ML Kit. Zero bytes of your photos or OCR text ever leave your device.</p>
+  <h2>1. Information We Collect &amp; On-Device OCR Processing</h2>
+  <p>ShotCut does not require account registration, cloud photo uploads, or advertising SDKs. All screenshots, extracted OCR text (receipts, expired coupons, chat notes), and search indexes are processed and stored <strong>locally on your device</strong> using Apple Vision (iOS) or Google ML Kit (Android). Your screenshots and OCR text never leave your device.</p>
 
   <h2>2. Photo Library Permission</h2>
   <ul>
-    <li><strong>Photos Read &amp; Delete</strong>: Used solely to read your screenshots locally for on-device OCR categorization and to delete only the screenshots you explicitly confirm in the native OS deletion prompt.</li>
-    <li><strong>No Location or Cloud Upload</strong>: ShotCut never accesses GPS location metadata and never transmits your screenshots to any external server.</li>
+    <li><strong>Photos Read &amp; Trash</strong>: Used solely to read your screenshots locally for on-device OCR categorization and to move only the screenshots you explicitly confirm in the native OS prompt into Recently Deleted (iOS) or system Trash (Android 11+, recoverable for 30 days).</li>
+    <li><strong>No Location or Cloud Photo Upload</strong>: ShotCut never accesses GPS location metadata and never transmits your screenshots or extracted OCR text to any external server.</li>
   </ul>
 
-  <h2>3. In-App Purchases &amp; Third-Party Protection (RevenueCat)</h2>
-  <p>Optional Lifetime Pro purchases are processed through Apple App Store and Google Play billing via <strong>RevenueCat, Inc.</strong> To verify and restore Pro entitlements, RevenueCat processes an anonymous App User ID, purchase transaction history/receipt status, and basic app/platform metadata. We never collect payment card details, personal contact details, photos/OCR content, or advertising tracking identifiers (IDFA/AAID), and we never track you across apps or websites. RevenueCat provides the same or equal level of privacy and data protection as stated in this Privacy Policy and processes purchase data strictly to fulfill and restore your Pro entitlement.</p>
+  <h2>3. Third-Party Services (RevenueCat &amp; Android ML Kit Diagnostics)</h2>
+  <ul>
+    <li><strong>In-App Purchases (RevenueCat, Inc.)</strong>: Optional Lifetime Pro purchases are processed through Apple App Store and Google Play billing via RevenueCat. To verify and restore Pro entitlements, RevenueCat processes an anonymous App User ID, purchase transaction history/receipt status, and basic app/platform metadata. RevenueCat provides the same or equal level of privacy and data protection as stated in this Privacy Policy and processes purchase data strictly to fulfill and restore your Pro entitlement.</li>
+    <li><strong>Google ML Kit (Android Only)</strong>: On Android, on-device OCR runs locally via Google ML Kit; screenshots and recognized text are never uploaded. Per Google's ML Kit disclosure, the Android ML Kit SDK may send basic diagnostics (app/device info, installation identifier, performance metrics, error codes) to Google for reliability and analytics. On iOS, ShotCut uses only Apple's built-in Vision framework.</li>
+    <li><strong>Zero Ads &amp; Zero Tracking</strong>: We never collect payment card details, personal contact details, photos/OCR content, or advertising tracking identifiers (IDFA/AAID), and we never track you across apps or websites.</li>
+  </ul>
 
   <h2>4. Data Retention, Deletion &amp; Revoking Consent</h2>
   <ul>
-    <li><strong>Local Device Data</strong>: Your OCR cache and app settings reside exclusively on your device. Clear them anytime in Settings &gt; Clear OCR Cache, or uninstall ShotCut to permanently delete all local app data.</li>
+    <li><strong>Local Device Data</strong>: Your OCR cache and app settings reside on your device (with Android Auto Backup disabled). Clear them anytime in Settings &gt; Clear OCR Cache, or uninstall ShotCut to permanently delete all local app data.</li>
     <li><strong>Revoking Permissions</strong>: You may change or revoke Photo Library access at any time in your device Settings.</li>
     <li><strong>Purchase Records &amp; Deletion Requests</strong>: Anonymous purchase receipt metadata processed by RevenueCat is retained only as needed to maintain and restore your Lifetime Pro purchase and comply with applicable accounting obligations. To request access to or deletion of RevenueCat purchase metadata, contact <a href="mailto:freewisl@nate.com">freewisl@nate.com</a> and we will respond within 14 days.</li>
   </ul>
